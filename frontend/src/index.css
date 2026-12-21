@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+.maplibregl-popup .maplibregl-popup-close-button {
+  right: 4px;
+}
